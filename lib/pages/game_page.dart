@@ -52,7 +52,7 @@ class _GamePageState extends State<GamePage> {
                         horizontal: size.width * 0.02,
                         vertical: size.height * 0.005,
                       ),
-                      child: Text("Time:  00:20 ", style: TextStyle(
+                      child: Text("Time:  00:10 ", style: TextStyle(
                         color: Colors.black,
                         fontSize: size.width * 0.07,
                         fontWeight: FontWeight.bold
